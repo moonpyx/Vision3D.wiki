@@ -1,4 +1,4 @@
-![](https://github.com/moonpyx/Vision3D/blob/master/assets/1.png?raw=true)
+![](https://github.com/moonpyx/Vision3D/blob/master/assets/1.gif?raw=true)
 
 ![](https://github.com/moonpyx/Vision3D/blob/master/assets/2.png?raw=true)
 
